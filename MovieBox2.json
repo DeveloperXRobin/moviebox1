@@ -1,8 +1,9 @@
 {
-  "versionName": "4.0.05.1217.02",
-  "forceUpdate": true,
-  "title": "New Version Release✨",
-  "description": "• Faster & smoother\n• Fixed major bugs\n• Enhanced security layers\n• Better than before",
-  "buttonText": "Update Now",
-  "buttonUrl": "https://t.me/Developer_X_Robin"
+"showDialog": fasle,
+"latestVersionCode": 2,
+"latestVersionName": "1.1",
+"title": "NEW UPDATE",
+"message": "PLEASE UPDATE YOUR APPS TO ENJOY NEW FEATURES\n━━━━━━━━━━━━━━━━━━━━━━\nআপডেটে ক্লিক করে আপনার অ্যাপটি আপডেট করুন এবং নতুন ফিচারগুলো উপভোগ করুন",
+"UpdateButtonText": "⬇️ UPDATE NOW",
+"UpdateButtonUrl": "https://t.me/Developer_X_Robin"
 }
