@@ -1,9 +1,7 @@
 {
-"showDialog": true,
-"latestVersionCode": 2,
-"latestVersionName": "1.1",
-"title": "NEW UPDATE",
-"message": "PLEASE UPDATE YOUR APPS TO ENJOY NEW FEATURES\n━━━━━━━━━━━━━━━━━━━━━━\nআপডেটে ক্লিক করে আপনার অ্যাপটি আপডেট করুন এবং নতুন ফিচারগুলো উপভোগ করুন",
-"UpdateButtonText": "⬇️ UPDATE NOW",
-"UpdateButtonUrl": "https://t.me/Developer_X_Robin"
+  "latestVersionCode": 266666666,
+  "latestVersionName": "1.1.0.8.8.8.8",
+  "updateUrl": "https://powermodapks.com/moviebox/",
+  "releaseNotes": "• New features added!\n• Performance improvements.\n• Bug fixes and stability enhancements.",
+  "forceUpdate": true
 }
