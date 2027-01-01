@@ -1,8 +1,7 @@
 {
-  "versionName": "3.0.16.0709.03",
-  "forceUpdate": true,
-  "title": "New Version Release✨",
-  "description": "• Faster & smoother\n• Fixed major bugs\n• Enhanced security layers\n• Better than before",
-  "buttonText": "Update Now",
-  "buttonUrl": "https://t.me/Developer_X_Robin/49"
+  "latestVersionCode": 4005121703,
+  "latestVersionName": "1.1.0.8.8.8.8",
+  "updateUrl": "https://t.me/Developer_X_Robin",
+  "releaseNotes": "• New features added!\n• Performance improvements.\n• Bug fixes and stability enhancements.",
+  "forceUpdate": true
 }
